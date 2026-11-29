@@ -9,7 +9,6 @@ import org.example.dto.TaskUpdateDto;
 import org.example.model.Task;
 import org.example.service.TaskService;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
